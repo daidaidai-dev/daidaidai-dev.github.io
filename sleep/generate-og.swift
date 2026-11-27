@@ -3,7 +3,7 @@ import AppKit
 let width = 1200
 let height = 630
 let output = CommandLine.arguments.count > 1 ? CommandLine.arguments[1] : "docs/assets/brand/og.jpg"
-let artboardPath = CommandLine.arguments.count > 2 ? CommandLine.arguments[2] : "docs/assets/artboards/01-calendar-iphone.jpg"
+let artboardPath = CommandLine.arguments.count > 2 ? CommandLine.arguments[2] : "docs/assets/artboards/hero-home-iphone.jpg"
 
 guard let artboard = NSImage(contentsOfFile: artboardPath),
       let bitmap = NSBitmapImageRep(
@@ -53,10 +53,10 @@ func draw(_ value: String, x: CGFloat, y: CGFloat, size: CGFloat, color: NSColor
 let purple = NSColor(calibratedRed: 0.36, green: 0.34, blue: 0.59, alpha: 1)
 let pink = NSColor(calibratedRed: 0.84, green: 0.29, blue: 0.53, alpha: 1)
 draw("ねむもこ  |  睡眠と体調管理", x: 72, y: 495, size: 25, color: purple)
-draw("眠る前から、", x: 68, y: 335, size: 72, color: purple, weight: .heavy)
-draw("起きたあとまで", x: 68, y: 238, size: 72, color: pink, weight: .heavy)
-draw("眠りと毎日の調子を、やさしく記録", x: 72, y: 156, size: 26, color: purple)
-draw("カレンダー・グラフ・分析・直近7日の振り返り", x: 72, y: 109, size: 19, color: purple, weight: .medium)
+draw("ねむもことつける、", x: 68, y: 335, size: 66, color: purple, weight: .heavy)
+draw("睡眠日誌", x: 68, y: 238, size: 76, color: pink, weight: .heavy)
+draw("睡眠・体調・服薬を、ひとつの日誌に", x: 72, y: 156, size: 26, color: purple)
+draw("タップでかんたん記録・カレンダーとグラフで振り返り", x: 72, y: 109, size: 19, color: purple, weight: .medium)
 
 context.flushGraphics()
 NSGraphicsContext.restoreGraphicsState()

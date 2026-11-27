@@ -3,7 +3,7 @@ import AppKit
 let width = 1200
 let height = 630
 let output = CommandLine.arguments.count > 1 ? CommandLine.arguments[1] : "docs/assets/brand/og.jpg"
-let artboardPath = CommandLine.arguments.count > 2 ? CommandLine.arguments[2] : "docs/assets/artboards/01-nemuru-mae-kara-iphone.jpg"
+let artboardPath = CommandLine.arguments.count > 2 ? CommandLine.arguments[2] : "docs/assets/artboards/01-calendar-iphone.jpg"
 
 guard let artboard = NSImage(contentsOfFile: artboardPath),
       let bitmap = NSBitmapImageRep(

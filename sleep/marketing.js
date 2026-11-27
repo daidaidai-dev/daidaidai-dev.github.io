@@ -1,11 +1,11 @@
 const screens = [
-  ["01-nemuru-mae-kara", "眠る前から起きたあとまで", "睡眠の前後をひとつの流れで", "眠る前から起きたあとまでの入力画面"],
-  ["02-kantan-kiroku", "睡眠時間をかんたん記録", "スタートして、起きたら記録", "睡眠中のタイマー画面"],
-  ["03-mainichi-no-choshi", "毎日の調子もいっしょに", "気分や疲労、生活習慣まで", "日中の調子やストレスを選ぶ記録画面"],
-  ["04-calendar", "カレンダーで変化をチェック", "日々の記録をひと目で", "表情と色で記録を見返すカレンダー画面"],
-  ["05-graph", "グラフで眠りを振り返り", "記録の移り変わりを見る", "睡眠時間を振り返るグラフ画面"],
-  ["06-analysis", "自分の傾向を見つけよう", "記録がそろうと分析を表示", "ねむもこ分析の画面"],
-  ["07-weekly-review", "ねむもこと週ごとに振り返り", "直近7日をやさしく確認", "直近7日の振り返り画面"]
+  ["01-calendar", "ねむもことつける睡眠日誌", "睡眠・体調・服薬を1日ずつ", "日ごとの起床後の状態が、ねむもこの表情と色で並ぶカレンダー画面"],
+  ["02-quick-entry", "タップでかんたん記録", "「いつものセット」で毎晩ラクに", "「前回と同じ」と「いつものセット」がある寝る前の記録画面"],
+  ["03-graph", "グラフで眠りを振り返る", "週・月の睡眠時間をひと目で", "起床日ごとの睡眠時間を棒グラフで見る画面"],
+  ["04-medication", "寝る前の睡眠薬もいっしょに記録", "飲んだ時刻と薬を、そのまま残せます", "寝る前の睡眠薬と服用時間を記録する画面"],
+  ["05-after-save", "記録すると、ねむもこがひと言", "睡眠時間に点数はつけません", "記録を保存したあと、ねむもこのひと言と睡眠時間が出る画面"],
+  ["06-night-mode", "眠るときは暗い画面で", "睡眠中は広告も出ません", "暗い配色で寝顔のねむもこが表示される睡眠中の画面"],
+  ["07-analysis", "自分の傾向を見つけよう", "記録どうしの違いを表示（参考）", "ストレスと疲労の推移と、生活要因との比較を見るねむもこ分析の画面"]
 ];
 
 const grid = document.querySelector("#screen-grid");
@@ -19,8 +19,8 @@ function renderScreens() {
     img.src = `./assets/artboards/${name}-${device}.jpg`;
     img.alt = alt;
     img.loading = index === 0 ? "eager" : "lazy";
-    img.width = device === "iphone" ? 829 : 1125;
-    img.height = device === "iphone" ? 1800 : 1500;
+    img.width = device === "iphone" ? 828 : 1125;
+    img.height = device === "iphone" ? 1799 : 1500;
     const caption = document.createElement("figcaption");
     const number = document.createElement("b");
     number.textContent = String(index + 1).padStart(2, "0");

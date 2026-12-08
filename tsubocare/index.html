@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#fff8ec">
+  <title>ツボケア｜ツボ押しセルフケア</title>
+  <meta name="description" content="首・肩や目のまわりなど、気になるところからケアを選べるiPhone・iPadアプリ。ツボの位置を図で確かめ、相棒のお手本とタイマーでツボ押しを始めましょう。">
+  <link rel="canonical" href="https://daidaidai-dev.github.io/tsubocare/">
+  <link rel="icon" type="image/png" href="./assets/icon.png">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="ja_JP">
+  <meta property="og:title" content="ツボケア｜ツボ押しセルフケア">
+  <meta property="og:description" content="ツボ倉さん・ツボ江ちゃんと、今日のからだにツボ押し習慣。">
+  <meta property="og:url" content="https://daidaidai-dev.github.io/tsubocare/">
+  <meta property="og:image" content="https://daidaidai-dev.github.io/tsubocare/assets/salon.jpg">
+  <meta property="og:image:alt" content="木漏れ日のサロンでツボ倉さんとツボ江ちゃんがお出迎え">
+  <meta name="twitter:card" content="summary_large_image">
+  <style>
+    :root{color-scheme:light;--ink:#253c32;--copy:#48564e;--green:#1e5c4d;--coral:#9d422f;--ivory:#fffaf0;--paper:#fffdf7;--line:#d8c4a5;--sage:#e8eee0;--shadow:0 .8rem 2rem #5e493418}
+    *,*::before,*::after{box-sizing:border-box}
+    html{scroll-padding-top:1rem}
+    body{margin:0;background:var(--ivory);color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"Hiragino Sans",Meiryo,sans-serif;line-height:1.75;overflow-wrap:anywhere}
+    a{color:var(--green);text-underline-offset:.25em}
+    a:focus-visible{outline:3px solid #2d6b99;outline-offset:4px;border-radius:.25rem}
+    img{display:block;max-width:100%;height:auto}
+    figure,p,h1,h2,h3{margin:0}
+    h1,h2,h3{line-height:1.28;letter-spacing:.015em}
+    h1{font-size:clamp(1.85rem,3.9vw,4.25rem);font-weight:850;line-height:1.16}
+    h2{font-size:clamp(1.65rem,3.3vw,2.65rem);font-weight:800}
+    h3{font-size:clamp(1.15rem,2.3vw,1.5rem)}
+    .wrap{width:min(100% - 2rem,72rem);margin-inline:auto}
+    .skip{position:absolute;z-index:3;left:.5rem;top:.5rem;background:#fff;padding:.6rem .9rem;transform:translateY(-150%)}
+    .skip:focus{transform:none}
+    .header{background:var(--paper);border-bottom:1px solid #e9dcc6}
+    .header-inner,.footer-inner{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:.65rem 1.1rem;padding-block:.7rem}
+    .brand{display:inline-flex;gap:.6rem;align-items:center;color:var(--green);font-size:1.2rem;font-weight:850;text-decoration:none}
+    .brand img{border-radius:.65rem}
+    .brand b{color:var(--coral)}
+    nav{display:flex;flex-wrap:wrap;gap:.55rem 1.2rem}
+    nav a{font-size:.92rem;font-weight:700}
+    .hero{background:linear-gradient(112deg,#fff1dc,#f5efd9 54%,#e8eee0);border-bottom:1px solid #e5d6bc}
+    .hero-grid{display:grid;grid-template-columns:minmax(0,.87fr) minmax(0,1.13fr);align-items:center;gap:clamp(1.25rem,4vw,4rem);padding-block:clamp(2rem,6vw,5rem)}
+    .hero-copy{container-type:inline-size}
+    .hero h1{font-size:clamp(1.65rem,11.5cqw,4.25rem)}
+    .hero h1 span{display:block;white-space:nowrap}
+    .hero h1 span:last-child{color:var(--coral);text-shadow:0 2px #fff7e8}
+    .hero p{max-width:33em;margin-top:1.05rem;color:var(--copy);font-size:clamp(1rem,1.5vw,1.12rem)}
+    .hero .compat{margin-top:.85rem;font-size:.9rem}
+    .hero-art{background:var(--paper);border:1px solid var(--line);border-radius:1.65rem;padding:.44rem;box-shadow:var(--shadow);transform:rotate(1deg)}
+    .hero-art img{width:100%;border-radius:1.25rem}
+    .button{display:inline-flex;align-items:center;min-height:2.8rem;border-radius:.78rem;padding:.55rem 1rem;background:var(--green);color:#fff;font-weight:750;text-decoration:none;box-shadow:0 3px #a3bba8}
+    .button:hover{background:#154638}
+    .hero .button{margin-top:1.35rem}
+    .section{padding-block:clamp(2.25rem,5vw,4rem)}
+    .section-intro{max-width:42rem;margin-bottom:1.4rem}
+    .section-intro p,.feature p{color:var(--copy);margin-top:.55rem}
+    .flow{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1.1rem;counter-reset:flow}
+    .step{display:grid;grid-template-rows:auto 1fr;border:1px solid #ddc7a6;border-radius:1.45rem;background:var(--paper);padding:1.1rem;box-shadow:var(--shadow);min-width:0;counter-increment:flow}
+    .step h3::before{content:counter(flow) / "";font-variant-numeric:tabular-nums;display:inline-grid;place-items:center;width:1.55em;height:1.55em;border-radius:50%;background:#f8dfcb;color:#873926;margin-right:.45em;font-size:.78em;vertical-align:.075em}
+    .step p{margin-top:.55rem;color:var(--copy);font-size:.94rem}
+    .screen{display:block;margin:1.1rem auto 0;max-width:17.3rem;align-self:end;border-radius:1.3rem;padding:.32rem;border:1px solid #d8c4a5;background:#fff8ea;box-shadow:0 .45rem 1rem #7056361c}
+    .screen img{width:100%;border-radius:.96rem}
+    .features{background:var(--sage);border-block:1px solid #d2dacb}
+    .feature-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1.1rem}
+    .feature{display:grid;grid-template-rows:auto 1fr;background:var(--paper);border:1px solid #d4d5bd;border-radius:1.45rem;padding:clamp(1rem,3vw,1.55rem);min-width:0}
+    .feature .screen{width:min(100%,15rem)}
+    .feature .tablet{width:min(100%,20rem)}
+    .help-panel{display:grid;grid-template-columns:1.15fr .85fr;gap:1.4rem;align-items:start;background:var(--paper);border:1px solid var(--line);padding:clamp(1.2rem,4vw,2rem);border-radius:1.45rem}
+    .help-panel p{margin-top:.55rem;color:var(--copy)}
+    .help-panel .legal{font-size:.88rem;border-top:1px solid #e8dcc6;padding-top:.75rem;grid-column:1/-1}
+    .footer{background:var(--paper);border-top:1px solid #e6d9c2}
+    .footer-inner{padding-block:1.1rem;color:var(--copy);font-size:.9rem}
+    @media(max-width:58rem){.hero-grid{grid-template-columns:1fr 1fr}.wrap{width:min(100% - 1.5rem,72rem)}.step{padding:.9rem}}
+    @media(max-width:45rem){.hero-grid,.feature-grid,.help-panel{grid-template-columns:1fr}.hero-art{transform:none}.hero-grid{gap:1.4rem}.hero-art{max-width:34rem}.flow{grid-template-columns:1fr}.step{grid-template-columns:1fr minmax(0,.75fr);grid-template-rows:1fr;gap:.75rem;align-items:center}.step .screen{align-self:center;margin:0}.step h3{font-size:1.16rem}.help-panel .legal{grid-column:auto}}
+    @media(max-width:23rem){nav{gap:.35rem .65rem}nav a{font-size:.83rem}.step{grid-template-columns:1fr}.step .screen{margin:0 auto;max-width:11rem}.step h3{font-size:1.15rem}}
+  </style>
+</head>
+<body>
+  <a class="skip" href="#main">本文へ移動</a>
+  <header class="header">
+    <div class="wrap header-inner">
+      <a class="brand" href="./"><img src="./assets/icon.png" width="42" height="42" alt=""><span><b>ツボ</b>ケア</span></a>
+      <nav aria-label="サイト案内"><a href="#flow">使い方</a><a href="#features">機能</a><a href="./support/">サポート</a></nav>
+    </div>
+  </header>
+  <main id="main">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="wrap hero-grid">
+        <div class="hero-copy">
+          <h1 id="hero-title"><span>今日のからだに、</span><span>ツボ押し習慣。</span></h1>
+          <p>首・肩や目のまわりなど、気になるところからケアを選ぶ。ツボ倉さん・ツボ江ちゃんのお手本とタイマーに合わせて、自分のペースで始められます。</p>
+          <a class="button" href="#flow">アプリの画面を見る</a>
+          <p class="compat">iPhone・iPad対応（iOS／iPadOS 17以降）・アカウント登録不要</p>
+        </div>
+        <figure class="hero-art"><img src="./assets/salon.jpg" alt="光が差し込むサロンで、ツボ倉さんとツボ江ちゃんがお出迎え" width="1500" height="1000" fetchpriority="high"></figure>
+      </div>
+    </section>
+    <section class="section" id="flow" aria-labelledby="flow-title">
+      <div class="wrap">
+        <div class="section-intro"><h2 id="flow-title">ツボ押しの流れ</h2><p>場所と押し方を先に確認できるので、はじめてのケアも一つずつ進められます。</p></div>
+        <ol class="flow">
+          <li class="step"><div><h3>ケアを選ぶ</h3><p>体調を確認してから、首・肩や目のまわりなど、気になる部位のメニューへ。複数のツボを順に案内するおすすめコースもあります。</p></div><a class="screen" href="./assets/care-menu.jpg" aria-label="ケアメニューの画面を拡大"><img src="./assets/care-menu.jpg" alt="首・肩、目のまわりなどが並ぶケアメニュー" width="570" height="1238" loading="lazy"></a></li>
+          <li class="step"><div><h3>押す場所を確認</h3><p>「場所と押し方」のイラストで、ツボの位置と目印を確認。指を当てる場所を見てから始められます。</p></div><a class="screen" href="./assets/location.jpg" aria-label="場所と押し方の画面を拡大"><img src="./assets/location.jpg" alt="イラストに目印を付けた肩井の「場所と押し方」画面" width="570" height="1238" loading="lazy"></a></li>
+          <li class="step"><div><h3>タイマーに合わせる</h3><p>お手本の動きと残り時間を見ながら実践。声と音楽、音楽だけ、音なしから選べ、途中で一時停止できます。</p></div><a class="screen" href="./assets/practice.jpg" aria-label="実践タイマーの画面を拡大"><img src="./assets/practice.jpg" alt="肩に手を当てるお手本と残り時間が見える実践画面" width="570" height="1238" loading="lazy"></a></li>
+        </ol>
+      </div>
+    </section>
+    <section class="section features" id="features" aria-labelledby="features-title">
+      <div class="wrap">
+        <div class="section-intro"><h2 id="features-title">ツボを調べる。ケアを振り返る。</h2><p>気になるツボを見つけたり、今日のケアをあとから見返したりできます。</p></div>
+        <div class="feature-grid">
+          <article class="feature"><div><h3>50か所のツボ図鑑</h3><p>名前・読み・コード・部位から探せます。気になるツボにはしおりを付け、自分用の目印もメモできます。</p></div><a class="screen tablet" href="./assets/atlas-ipad.jpg" aria-label="iPadのツボ図鑑を拡大"><img src="./assets/atlas-ipad.jpg" alt="名前の検索欄と部位別の一覧があるiPadのツボ図鑑" width="840" height="1120" loading="lazy"></a></article>
+          <article class="feature"><div><h3>わたしのケア記録</h3><p>ケアのあとに、体感・続けやすさ・メモを残せます。日付やケアの内容は、記録画面で見返せます。</p></div><a class="screen" href="./assets/care-log.jpg" aria-label="ケア記録の画面を拡大"><img src="./assets/care-log.jpg" alt="ケアした日と内容を並べたケア記録画面" width="520" height="1130" loading="lazy"></a></article>
+        </div>
+      </div>
+    </section>
+    <section class="section" aria-labelledby="help-title">
+      <div class="wrap help-panel">
+        <div><h2 id="help-title">サポートとプライバシー</h2><p>ケア記録やメモは端末内に保存されます。使い方やデータの取り扱いは、以下のページをご覧ください。</p></div>
+        <nav aria-label="サポート案内"><a href="./support/">サポート・お問い合わせ</a><a href="./privacy/">プライバシーポリシー</a></nav>
+        <p class="legal">ツボケアは日常のセルフケアを案内するアプリです。医療機器ではなく、診断・治療・予防を目的としたものではありません。</p>
+      </div>
+    </section>
+  </main>
+  <footer class="footer"><div class="wrap footer-inner"><span>ツボケア · Daisuke Inoue</span><a href="#main">ページの先頭へ</a></div></footer>
+</body>
+</html>

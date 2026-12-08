@@ -11,13 +11,14 @@
   <meta property="og:type" content="website">
   <meta property="og:locale" content="ja_JP">
   <meta property="og:title" content="ツボケア｜ツボ押しセルフケア">
-  <meta property="og:description" content="ツボ倉さん・ツボ江ちゃんと、今日のからだにツボ押し習慣。">
+  <meta property="og:description" content="ツボ倉さん・ツボ江ちゃんと、今日のからだにツボ押し習慣">
   <meta property="og:url" content="https://daidaidai-dev.github.io/tsubocare/">
   <meta property="og:image" content="https://daidaidai-dev.github.io/tsubocare/assets/salon.jpg">
   <meta property="og:image:alt" content="木漏れ日のサロンでツボ倉さんとツボ江ちゃんがお出迎え">
   <meta name="twitter:card" content="summary_large_image">
   <style>
-    :root{color-scheme:light;--ink:#253c32;--copy:#48564e;--green:#1e5c4d;--coral:#9d422f;--ivory:#fffaf0;--paper:#fffdf7;--line:#d8c4a5;--sage:#e8eee0;--shadow:0 .8rem 2rem #5e493418}
+    @font-face{font-family:TsuboRound;src:url("./assets/round-headings.ttf") format("truetype");font-weight:800; font-display:swap}
+    :root{color-scheme:light;--ink:#253c32;--copy:#48564e;--green:#1e5c4d;--coral:#9d422f;--ivory:#fffaf0;--paper:#fffdf8;--line:#dfc8a1;--sage:#e8f3e6;--shadow:0 .8rem 1.8rem #61472e17}
     *,*::before,*::after{box-sizing:border-box}
     html{scroll-padding-top:1rem}
     body{margin:0;background:var(--ivory);color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"Hiragino Sans",Meiryo,sans-serif;line-height:1.75;overflow-wrap:anywhere}
@@ -25,6 +26,7 @@
     a:focus-visible{outline:3px solid #2d6b99;outline-offset:4px;border-radius:.25rem}
     img{display:block;max-width:100%;height:auto}
     figure,p,h1,h2,h3{margin:0}
+    h1,h2,h3,.brand,.hero-art figcaption{font-family:TsuboRound,-apple-system,"Hiragino Maru Gothic ProN","Hiragino Sans",sans-serif;font-weight:800}
     h1,h2,h3{line-height:1.28;letter-spacing:.015em}
     h1{font-size:clamp(1.85rem,3.9vw,4.25rem);font-weight:850;line-height:1.16}
     h2{font-size:clamp(1.65rem,3.3vw,2.65rem);font-weight:800}
@@ -32,38 +34,52 @@
     .wrap{width:min(100% - 2rem,72rem);margin-inline:auto}
     .skip{position:absolute;z-index:3;left:.5rem;top:.5rem;background:#fff;padding:.6rem .9rem;transform:translateY(-150%)}
     .skip:focus{transform:none}
-    .header{background:var(--paper);border-bottom:1px solid #e9dcc6}
+    .header{background:#fffaf0;border-bottom:2px solid #ead6ad}
     .header-inner,.footer-inner{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:.65rem 1.1rem;padding-block:.7rem}
     .brand{display:inline-flex;gap:.6rem;align-items:center;color:var(--green);font-size:1.2rem;font-weight:850;text-decoration:none}
     .brand img{border-radius:.65rem}
     .brand b{color:var(--coral)}
     nav{display:flex;flex-wrap:wrap;gap:.55rem 1.2rem}
-    nav a{font-size:.92rem;font-weight:700}
-    .hero{background:linear-gradient(112deg,#fff1dc,#f5efd9 54%,#e8eee0);border-bottom:1px solid #e5d6bc}
-    .hero-grid{display:grid;grid-template-columns:minmax(0,.87fr) minmax(0,1.13fr);align-items:center;gap:clamp(1.25rem,4vw,4rem);padding-block:clamp(2rem,6vw,5rem)}
+    nav a{font-size:.92rem;font-weight:750}
+    .header nav a{padding:.2rem .55rem;border-radius:.55rem;text-decoration:none}
+    .header nav a:hover{background:#dff1e3}
+    .hero{position:relative;overflow:hidden;background:#fff1d5;border-bottom:2px solid #eedbb8}
+    .hero::before{position:absolute;inset:0;content:"";pointer-events:none;background:radial-gradient(circle at 86% 8%,#fffce9 0 12%,transparent 12.2%),radial-gradient(ellipse at 93% 74%,#d4eddb 0 37%,transparent 37.2%),radial-gradient(circle at 5% 98%,#ffd9c1 0 14%,transparent 14.2%)}
+    .hero-grid{display:grid;grid-template-columns:minmax(0,.87fr) minmax(0,1.13fr);align-items:center;gap:clamp(1.25rem,4vw,4rem);padding-block:clamp(2.15rem,5vw,4.4rem);position:relative}
     .hero-copy{container-type:inline-size}
-    .hero h1{font-size:clamp(1.65rem,11.5cqw,4.25rem)}
-    .hero h1 span{display:block;white-space:nowrap}
-    .hero h1 span:last-child{color:var(--coral);text-shadow:0 2px #fff7e8}
+    .hero h1{font-size:clamp(1.63rem,11.4cqw,4.4rem);color:#1b5f51;letter-spacing:-.035em}
+    .hero h1 > span{display:block;white-space:nowrap}
+    .hero h1 .headline-strong{width:max-content;max-width:100%;position:relative;isolation:isolate;color:#ae4633;transform:rotate(-2deg);transform-origin:left center;margin-top:.03em}
+    .headline-strong::after{content:"";position:absolute;z-index:-1;left:.02em;right:-.12em;bottom:.025em;height:.34em;border-radius:99px;background:#ffd89a}
+    .headline-strong em{color:#216857;font-style:normal}
+    .hero h1 span{-webkit-text-stroke:.085em #fffaf2;paint-order:stroke fill;text-shadow:0 .052em 0 #e4a77d}
     .hero p{max-width:33em;margin-top:1.05rem;color:var(--copy);font-size:clamp(1rem,1.5vw,1.12rem)}
     .hero .compat{margin-top:.85rem;font-size:.9rem}
-    .hero-art{background:var(--paper);border:1px solid var(--line);border-radius:1.65rem;padding:.44rem;box-shadow:var(--shadow);transform:rotate(1deg)}
-    .hero-art img{width:100%;border-radius:1.25rem}
+    .hero-art{position:relative;background:#fffdf5;border:2px solid #e2bc85;border-radius:2.15rem;padding:.45rem;box-shadow:0 .45rem #ecc99d,0 1.1rem 1.7rem #805c3023;transform:rotate(1.2deg);margin:.65rem .35rem .7rem 0}
+    .hero-art img{width:100%;border-radius:1.6rem}
+    .hero-art figcaption{position:absolute;right:.85rem;bottom:.7rem;color:#743d25;background:#fff5d9;border:1px solid #d6a462;border-radius:1rem .95rem .12rem 1rem;padding:.42rem .8rem;font-weight:800;font-size:clamp(.83rem,1.8vw,1.05rem);transform:rotate(-3deg);box-shadow:0 .18rem #c5a47a64}
+    .hero-art::after{position:absolute;right:-.65rem;top:-.75rem;content:"";width:2rem;height:2rem;pointer-events:none;background:#ffdc76;clip-path:polygon(50% 0,62% 38%,100% 50%,62% 62%,50% 100%,38% 62%,0 50%,38% 38%);filter:drop-shadow(0 2px #bf823e)}
     .button{display:inline-flex;align-items:center;min-height:2.8rem;border-radius:.78rem;padding:.55rem 1rem;background:var(--green);color:#fff;font-weight:750;text-decoration:none;box-shadow:0 3px #a3bba8}
     .button:hover{background:#154638}
-    .hero .button{margin-top:1.35rem}
+    .hero .button{margin-top:1.28rem;background:#216754;border-radius:2rem;box-shadow:0 4px #a6caad;padding-inline:1.2rem}
+    .hero .button:hover{background:#174c40}
     .section{padding-block:clamp(2.25rem,5vw,4rem)}
     .section-intro{max-width:42rem;margin-bottom:1.4rem}
+    .section-intro h2{color:#27594a}
+    .section-intro h2::after{content:"";display:block;width:3.6rem;height:.32rem;margin-top:.52rem;border-radius:1rem;background:#f1b578}
     .section-intro p,.feature p{color:var(--copy);margin-top:.55rem}
     .flow{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1.1rem;counter-reset:flow}
-    .step{display:grid;grid-template-rows:auto 1fr;border:1px solid #ddc7a6;border-radius:1.45rem;background:var(--paper);padding:1.1rem;box-shadow:var(--shadow);min-width:0;counter-increment:flow}
-    .step h3::before{content:counter(flow) / "";font-variant-numeric:tabular-nums;display:inline-grid;place-items:center;width:1.55em;height:1.55em;border-radius:50%;background:#f8dfcb;color:#873926;margin-right:.45em;font-size:.78em;vertical-align:.075em}
+    .step{--card:#fff0de;--card-line:#edc69b;--number:#f8ceab;display:grid;grid-template-rows:auto 1fr;border:2px solid var(--card-line);border-radius:1.65rem;background:var(--card);padding:1.15rem;box-shadow:0 .27rem var(--card-line);min-width:0;counter-increment:flow}
+    .step:nth-child(2){--card:#e9f5e9;--card-line:#adcdb6;--number:#c2e6cc}
+    .step:nth-child(3){--card:#fff5d9;--card-line:#e7ca86;--number:#f7dc92}
+    .step h3::before{content:counter(flow) / "";font-variant-numeric:tabular-nums;display:inline-grid;place-items:center;width:1.55em;height:1.55em;border-radius:50%;background:var(--number);color:#583b29;margin-right:.45em;font-size:.78em;vertical-align:.075em}
     .step p{margin-top:.55rem;color:var(--copy);font-size:.94rem}
     .screen{display:block;margin:1.1rem auto 0;max-width:17.3rem;align-self:end;border-radius:1.3rem;padding:.32rem;border:1px solid #d8c4a5;background:#fff8ea;box-shadow:0 .45rem 1rem #7056361c}
     .screen img{width:100%;border-radius:.96rem}
-    .features{background:var(--sage);border-block:1px solid #d2dacb}
+    .features{background:var(--sage);border-block:2px solid #cedecb}
     .feature-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1.1rem}
     .feature{display:grid;grid-template-rows:auto 1fr;background:var(--paper);border:1px solid #d4d5bd;border-radius:1.45rem;padding:clamp(1rem,3vw,1.55rem);min-width:0}
+    .feature:nth-child(2){background:#fff1e6;border-color:#ebc9ac}
     .feature .screen{width:min(100%,15rem)}
     .feature .tablet{width:min(100%,20rem)}
     .help-panel{display:grid;grid-template-columns:1.15fr .85fr;gap:1.4rem;align-items:start;background:var(--paper);border:1px solid var(--line);padding:clamp(1.2rem,4vw,2rem);border-radius:1.45rem}
@@ -72,7 +88,7 @@
     .footer{background:var(--paper);border-top:1px solid #e6d9c2}
     .footer-inner{padding-block:1.1rem;color:var(--copy);font-size:.9rem}
     @media(max-width:58rem){.hero-grid{grid-template-columns:1fr 1fr}.wrap{width:min(100% - 1.5rem,72rem)}.step{padding:.9rem}}
-    @media(max-width:45rem){.hero-grid,.feature-grid,.help-panel{grid-template-columns:1fr}.hero-art{transform:none}.hero-grid{gap:1.4rem}.hero-art{max-width:34rem}.flow{grid-template-columns:1fr}.step{grid-template-columns:1fr minmax(0,.75fr);grid-template-rows:1fr;gap:.75rem;align-items:center}.step .screen{align-self:center;margin:0}.step h3{font-size:1.16rem}.help-panel .legal{grid-column:auto}}
+    @media(max-width:45rem){.header nav{gap:.35rem}.header nav a{padding:.2rem .42rem}.hero-grid,.feature-grid,.help-panel{grid-template-columns:1fr}.hero-art{transform:none;margin:.35rem 0 .4rem}.hero-grid{gap:1.4rem}.hero-art{max-width:34rem}.flow{grid-template-columns:1fr}.step{grid-template-columns:1fr minmax(0,.75fr);grid-template-rows:1fr;gap:.75rem;align-items:center}.step .screen{align-self:center;margin:0}.step h3{font-size:1.16rem}.help-panel .legal{grid-column:auto}}
     @media(max-width:23rem){nav{gap:.35rem .65rem}nav a{font-size:.83rem}.step{grid-template-columns:1fr}.step .screen{margin:0 auto;max-width:11rem}.step h3{font-size:1.15rem}}
   </style>
 </head>
@@ -88,17 +104,17 @@
     <section class="hero" aria-labelledby="hero-title">
       <div class="wrap hero-grid">
         <div class="hero-copy">
-          <h1 id="hero-title"><span>今日のからだに、</span><span>ツボ押し習慣。</span></h1>
-          <p>首・肩や目のまわりなど、気になるところからケアを選ぶ。ツボ倉さん・ツボ江ちゃんのお手本とタイマーに合わせて、自分のペースで始められます。</p>
+          <h1 id="hero-title"><span>今日のからだに、</span><span class="headline-strong">ツボ押し<em>習慣</em></span></h1>
+          <p>首・肩、目のまわり。今日はどこをいたわる？<br>ツボ倉さんとツボ江ちゃんが、押す場所と押し方を案内します。</p>
           <a class="button" href="#flow">アプリの画面を見る</a>
           <p class="compat">iPhone・iPad対応（iOS／iPadOS 17以降）・アカウント登録不要</p>
         </div>
-        <figure class="hero-art"><img src="./assets/salon.jpg" alt="光が差し込むサロンで、ツボ倉さんとツボ江ちゃんがお出迎え" width="1500" height="1000" fetchpriority="high"></figure>
+        <figure class="hero-art"><img src="./assets/salon.jpg" alt="光が差し込むサロンで、ツボ倉さんとツボ江ちゃんがお出迎え" width="1500" height="1000" fetchpriority="high"><figcaption>いらっしゃいませ</figcaption></figure>
       </div>
     </section>
     <section class="section" id="flow" aria-labelledby="flow-title">
       <div class="wrap">
-        <div class="section-intro"><h2 id="flow-title">ツボ押しの流れ</h2><p>場所と押し方を先に確認できるので、はじめてのケアも一つずつ進められます。</p></div>
+        <div class="section-intro"><h2 id="flow-title">ツボ押しの流れ</h2><p>どこを押す？ 何秒くらい？ イラストとタイマーを見ながら、一つずつ進められます。</p></div>
         <ol class="flow">
           <li class="step"><div><h3>ケアを選ぶ</h3><p>体調を確認してから、首・肩や目のまわりなど、気になる部位のメニューへ。複数のツボを順に案内するおすすめコースもあります。</p></div><a class="screen" href="./assets/care-menu.jpg" aria-label="ケアメニューの画面を拡大"><img src="./assets/care-menu.jpg" alt="首・肩、目のまわりなどが並ぶケアメニュー" width="570" height="1238" loading="lazy"></a></li>
           <li class="step"><div><h3>押す場所を確認</h3><p>「場所と押し方」のイラストで、ツボの位置と目印を確認。指を当てる場所を見てから始められます。</p></div><a class="screen" href="./assets/location.jpg" aria-label="場所と押し方の画面を拡大"><img src="./assets/location.jpg" alt="イラストに目印を付けた肩井の「場所と押し方」画面" width="570" height="1238" loading="lazy"></a></li>
@@ -108,7 +124,7 @@
     </section>
     <section class="section features" id="features" aria-labelledby="features-title">
       <div class="wrap">
-        <div class="section-intro"><h2 id="features-title">ツボを調べる。ケアを振り返る。</h2><p>気になるツボを見つけたり、今日のケアをあとから見返したりできます。</p></div>
+        <div class="section-intro"><h2 id="features-title">ツボ図鑑とケア記録</h2><p>気になるツボを探したり、今日のケアを見返したり。</p></div>
         <div class="feature-grid">
           <article class="feature"><div><h3>50か所のツボ図鑑</h3><p>名前・読み・コード・部位から探せます。気になるツボにはしおりを付け、自分用の目印もメモできます。</p></div><a class="screen tablet" href="./assets/atlas-ipad.jpg" aria-label="iPadのツボ図鑑を拡大"><img src="./assets/atlas-ipad.jpg" alt="名前の検索欄と部位別の一覧があるiPadのツボ図鑑" width="840" height="1120" loading="lazy"></a></article>
           <article class="feature"><div><h3>わたしのケア記録</h3><p>ケアのあとに、体感・続けやすさ・メモを残せます。日付やケアの内容は、記録画面で見返せます。</p></div><a class="screen" href="./assets/care-log.jpg" aria-label="ケア記録の画面を拡大"><img src="./assets/care-log.jpg" alt="ケアした日と内容を並べたケア記録画面" width="520" height="1130" loading="lazy"></a></article>

@@ -1,0 +1,257 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<title>サポート · Wagara Motion</title>
+<style>
+:root{--ink:#172f42;--paper:#faf7ef;--seal:#a43825;--rule:#d3ccbd;--muted:#4a5b64;--link:#174f75}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:1.04rem/1.8 -apple-system,BlinkMacSystemFont,"Hiragino Sans","Yu Gothic",sans-serif;overflow-wrap:anywhere}
+header,main{width:min(91%,52rem);margin:auto}
+header,.langs,.brand,.pages,.footlinks,.meta{display:flex;align-items:center;flex-wrap:wrap}
+header,.footlinks{justify-content:space-between;gap:.3rem 1rem}
+header{padding:1rem 0 .7rem;border-bottom:1px solid var(--ink)}
+.langs{gap:1.1rem}
+.brand,h1,h2,summary{font-family:Georgia,"Hiragino Mincho ProN","Yu Mincho",serif;line-height:1.45;text-wrap:pretty}
+.brand{font-weight:700;font-size:1.34rem;gap:.6rem}
+.seal{display:inline-grid;place-items:center;width:1.72rem;aspect-ratio:1;color:#fff;background:var(--seal);border-radius:.28rem;transform:rotate(-5deg);font-size:1.14rem}
+a{color:var(--link);text-underline-offset:.25em;text-decoration-thickness:.07em}
+a:hover,summary:hover{color:var(--seal)}
+:focus-visible{outline:3px solid var(--seal);outline-offset:3px}
+nav a,.footlinks a,section a{display:inline-flex;align-items:center;min-height:44px}
+.langs a,.pages a{font-size:.95rem;text-decoration:none}
+.langs a[aria-current]{font-weight:bold;color:var(--seal);text-decoration:underline;text-decoration-thickness:2px}
+/* A link ending in #ja or #en should include the language controls above the article. */
+article{padding-bottom:2rem;scroll-margin-top:12rem}
+.meta{gap:.3rem 1rem;justify-content:space-between}
+.pages{gap:1.35rem}
+.pages a{border-bottom:2px solid transparent;min-height:50px}
+.pages [aria-current]{border-color:var(--seal);color:var(--ink);font-weight:bold}
+.hero{position:relative;isolation:isolate;padding:clamp(2rem,6vw,3.25rem) 0 1.7rem}
+.hero::before{content:"";position:absolute;inset:1.15rem 0 1.1rem 55%;z-index:-1;opacity:.13;background:
+  repeating-radial-gradient(circle at 50% 100%,transparent 0 5px,#426482 5.8px 6.6px,transparent 7.1px 9px) 0 0/72px 36px;
+  mask-image:linear-gradient(110deg,transparent 12%,#000 100%)}
+h1{font-size:clamp(1.55rem,5.3vw,2.55rem);margin:0 0 .55rem;letter-spacing:.015em}
+p{margin:0 0 .8rem}
+.intro{max-width:78%;margin:0;font-size:1.08rem;white-space:pre-line}
+.jump{display:flex;flex-wrap:wrap;gap:0 1.7rem;margin:0 0 2.45rem;padding:.6rem 1.25rem;border-left:3px solid var(--seal);background:#f0ece2}
+.jump a{font-size:.96rem;gap:.5rem}
+.jump a::after{content:"↓";color:var(--seal)}
+section{border-top:1px solid var(--rule);padding:1.65rem 0 1.5rem;scroll-margin-top:1rem}
+h2{font-size:1.36rem;margin:0 0 .78rem;line-height:1.55}
+h2::before{content:"";display:inline-block;width:.53rem;height:.53rem;background:var(--seal);transform:rotate(45deg);margin:0 .85rem .19rem .1rem}
+details+details{border-top:1px solid #ded8cd}
+summary{position:relative;display:block;font-size:1.12rem;font-weight:600;list-style:none;cursor:pointer;padding:1rem 2.2rem 1rem 0}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";color:var(--seal);font:1.46rem/1 system-ui;position:absolute;right:.3rem;top:1rem}
+details[open] summary::after{content:"−"}
+details[open] summary{color:var(--seal)}
+.answer{padding:0 .8rem .85rem 0}
+section a{margin-right:1.3rem}
+section p:last-child{margin-bottom:0}
+section:target h2{color:var(--seal)}
+.contact{background:#edf0ee;padding:1.5rem;border-top:2px solid var(--ink);margin:1.1rem 0}
+.contact a{font-weight:600}
+.contact a[href^="https://docs.google.com/forms/"]{display:flex;width:fit-content;max-width:100%;margin:.7rem 0;padding:.55rem 1rem;color:white;background:var(--ink);border-radius:.35rem;text-decoration:none}
+.contact a[href^="https://docs.google.com/forms/"]:hover{background:var(--seal)}
+footer{padding-top:1.1rem;border-top:1px solid var(--ink);font-size:.93rem;color:var(--muted)}
+footer p{font-size:.84rem}
+.footlinks{margin:.35rem 0 .85rem}
+@media(max-width:40rem){
+  body{font-size:1rem}header{padding:.6rem 0}.brand{font-size:1.12rem;gap:.4rem}.seal{width:1.45rem;font-size:1rem}
+  .langs{gap:.85rem}.langs a,.pages a{font-size:.9rem}.pages{gap:1rem}
+  .meta{row-gap:0}.intro{max-width:100%;font-size:1rem}.hero::before{inset:.45rem 0 auto 48%;height:4.2rem}
+  .jump{margin-bottom:1.6rem;padding:.55rem .9rem;column-gap:1rem}
+  .jump a{font-size:.93rem}.contact{padding:1.2rem 1rem}h2{font-size:1.2rem}summary{font-size:1.05rem}
+  section{padding:1.35rem 0}.answer{padding-right:0}
+}
+@media print{.langs,.pages,.jump,.footlinks{display:none}details>*{display:block}summary::after{display:none}}
+</style>
+</head>
+<body>
+<header>
+<div class="brand"><span class="seal" aria-hidden="true">紋</span>Wagara Motion</div>
+<nav class="langs" aria-label="言語 / Language">
+<a href="#ja" lang="ja" hreflang="ja">日本語</a>
+<a href="#en" lang="en" hreflang="en">English</a>
+</nav>
+</header>
+<main>
+<article id="ja" lang="ja" aria-labelledby="ja-title">
+<div class="meta">
+<nav class="pages" aria-label="ページ"><a href="#ja" aria-current="page">サポート</a><a href="../privacy/index.html#ja">プライバシーポリシー</a></nav>
+</div>
+<div class="hero"><h1 id="ja-title">サポート</h1>
+<p class="intro">一筆から紋をつくる方法や、作品の保存、購入の復元についてご案内します。</p></div>
+<nav class="jump" aria-label="目次"><a href="#ja-gallery">描く・作品帳</a><a href="#ja-share">壁紙・共有</a><a href="#ja-purchases">購入・復元</a><a href="#ja-data">広告・データ</a><a href="#ja-contact">お問い合わせ</a></nav>
+<section id="ja-gallery"><h2>描く・作品帳</h2>
+<details id="ja-first"><summary>描いた紋を作品帳に残すには？</summary>
+<div class="answer"><p>紙の上に一筆描き、指を離します。仕上げ画面で和柄や色を選び、「保存」をタップします。描き始めの画面の左上にある本のアイコンから「作品帳」を開けます。</p>
+<p>もう一度手順を見るには、「設定」で「チュートリアルをもう一度」を選びます。</p>
+</div></details>
+<details id="ja-layout"><summary>同じ一筆で違う紋を作れますか？</summary>
+<div class="answer"><p>「構図」の「広がり」で、同じ筆跡を2つ、3つ、4つに広げられます。最初の作品を保存したあと、同じ仕上げ画面で設定を変えて「別に保存」を選ぶと、両方を作品帳に残せます。</p>
+</div></details>
+<details id="ja-edit"><summary>作品名や仕上げを変えるには？</summary>
+<div class="answer"><p>作品帳で作品を開き、鉛筆のアイコンから名前を変更できます。「仕上げを変える」で調整し、「完了」を押すと元の作品を更新します。変更を取り消すには「戻す」を選びます。</p>
+</div></details>
+<details id="ja-missing"><summary>作品が見つからないときは？</summary>
+<div class="answer"><p>作品帳を「すべて」に切り替えます。読み込みに失敗した場合は「もう一度読み込む」を選んでください。作品は端末に保存されます。アプリを削除すると作品も失われるため、再インストールはお控えください。購入の復元では作品は戻りません。</p>
+</div></details>
+</section>
+<section id="ja-share"><h2>壁紙・共有</h2>
+<details id="ja-wallpaper"><summary>紋をiPhoneの壁紙にするには？</summary>
+<div class="answer"><p>「壁紙にする」で紋を指で移動し、2本の指で大きさを調整します。「写真に保存」を選び、iPhoneの「設定」から「壁紙」→「新しい壁紙を追加」で保存した画像を選びます。</p>
+</div></details>
+<details id="ja-export"><summary>画像や動画を共有できないときは？</summary>
+<div class="answer"><p>作品帳で作品を開き、共有アイコンから画像か動画と縦横比を選びます。「画像を共有」または「動画を共有」をタップして、書き出しが終わるまでお待ちください。</p>
+<p>失敗した場合は、端末の空き容量を確認します。写真への保存だけができない場合は、iPhoneの「設定」でWagara Motionに写真の追加を許可してください。</p>
+</div></details>
+</section>
+<section id="ja-purchases"><h2>購入・復元</h2>
+<details id="ja-plans"><summary>買い切りと会員の違いは？</summary>
+<div class="answer"><p>「工房コレクション 第一集」は、8テーマを使った作品を保存・共有できる買い切り商品です。基本の仕上げでの保存と共有は無料です。</p>
+<p>「プレミアム工房」は月額または年額の自動更新です。会員期間中は8テーマに加えて、仕上げの見比べ、仕上げ登録、背景透過PNG、高解像度出力、一括書き出しを利用できます。どちらの購入でも利用権が有効な間は広告が非表示になります。</p>
+</div></details>
+<details id="ja-restore"><summary>購入した機能が使えないときは？</summary>
+<div class="answer"><p>購入時と同じApple Accountでサインインし、インターネットに接続します。アプリの「設定」左上の朱印から「プレミアム工房」を開き、「購入を復元する」を選びます。買い切り商品の購入画面からも復元できます。再購入する必要はありません。</p>
+<a href="https://support.apple.com/ja-jp/108096">Appleで復元方法を確認する</a>
+</div></details>
+<details id="ja-cancel"><summary>定期購入の解約や返金の申請は？</summary>
+<div class="answer"><p>「プレミアム工房」の「サブスクリプションの管理」、またはiPhoneの「設定」→自分の名前→「サブスクリプション」から管理します。アプリの削除だけでは解約されません。</p>
+<p>通常、解約後も有効期限まで利用できます。期限が切れても、保存した作品と別途購入した買い切り商品の利用権は残ります。返金の申請はAppleが受け付けます。</p>
+<a href="https://support.apple.com/ja-jp/118428">Appleで解約方法を確認する</a>
+<a href="https://support.apple.com/ja-jp/118223">Appleで返金の申請方法を確認する</a>
+</div></details>
+</section>
+<section id="ja-data"><h2>広告・データ</h2>
+<details id="ja-choices"><summary>広告の同意を変更・撤回するには？</summary>
+<div class="answer"><p>アプリの「設定」で「広告のプライバシー設定」を選びます。見当たらない場合や購入後は「プライバシーポリシー」から選択肢を確認できます。選択肢は地域や端末によって異なります。確認時にGoogleに接続することがあります。</p>
+<a href="../privacy/index.html#ja-choices">地域別の広告設定</a>
+</div></details>
+<details id="ja-delete"><summary>作品や問い合わせ記録を削除するには？</summary>
+<div class="answer"><p>作品帳で作品を開き、右上の「…」→「作品を削除」→「削除する」を選びます。写真や共有先に保存した画像・動画は別途削除してください。</p>
+<p>問い合わせ記録の削除を希望する場合は、専用フォームで「広告・プライバシー・データの削除」を選びます。</p>
+<a href="../privacy/index.html#ja-delete">削除とバックアップについて</a>
+</div></details>
+</section>
+<section class="contact" id="ja-contact">
+<h2>お問い合わせ</h2>
+<a href="https://docs.google.com/forms/d/e/1FAIpQLScanFs0HdvLCf6DtdmvfLoDNV41Vy4ZllWocWG86DSuGuD-uw/viewform?hl=ja">お問い合わせフォームを開く</a>
+<p>不具合の場合は、どの画面で何をしたときに、何が起きたかをお知らせください。パスワード、注文番号、決済情報は記入しないでください。</p>
+<p>お問い合わせにはGoogleフォームを使用します。種類と内容は必須です。端末の機種、iOSのバージョン、返信先メールアドレスは任意です。返信が必要な場合はメールアドレスをご記入ください。</p>
+<p>これらの情報は、内容の確認、調査、返信と必要な記録にのみ使用します。</p>
+<p>運営者が保管するフォームの回答と返信メールは、対応完了後90日以内に削除します。</p>
+<a href="../privacy/index.html#ja-inquiries">お問い合わせ情報の取り扱い</a>
+</section>
+<footer><div class="footlinks">
+<a href="../privacy/index.html#ja">プライバシーポリシー</a>
+<a href="#ja">↑ 先頭へ戻る</a>
+</div><p>Wagara Motion · Daisuke Inoue</p>
+<p>GitHub Pagesでこのページを閲覧すると、安全のためGitHubにIPアドレスが記録されます。 <a href="https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages#data-collection">GitHub Pages</a></p>
+</footer></article>
+<article id="en" lang="en" aria-labelledby="en-title">
+<div class="meta">
+<nav class="pages" aria-label="Pages"><a href="#en" aria-current="page">Support</a><a href="../privacy/index.html#en">Privacy Policy</a></nav>
+</div>
+<div class="hero"><h1 id="en-title">Support</h1>
+<p class="intro">Learn how to turn a stroke into a crest, save your artwork and restore purchases.</p></div>
+<nav class="jump" aria-label="Quick links"><a href="#en-gallery">Drawing and Gallery</a><a href="#en-share">Wallpaper and sharing</a><a href="#en-purchases">Purchases and subscriptions</a><a href="#en-data">Ads and data</a><a href="#en-contact">Contact</a></nav>
+<section id="en-gallery"><h2>Drawing and Gallery</h2>
+<details id="en-first"><summary>How do I save my first crest?</summary>
+<div class="answer"><p>Draw a stroke on the paper and lift your finger. In Finishing Touches, choose a pattern and color, then tap Save. Open the Gallery using the book icon at the top left of the drawing screen.</p>
+<p>To see the walkthrough again, open Settings and tap Replay Tutorial.</p>
+</div></details>
+<details id="en-layout"><summary>Can I make different crests from one stroke?</summary>
+<div class="answer"><p>In Layout, change Count to 2, 3 or 4 to repeat the same stroke. After saving the first version, adjust the settings on the same screen and tap Save Copy to keep both in the Gallery.</p>
+</div></details>
+<details id="en-edit"><summary>How do I rename a piece or edit its finish?</summary>
+<div class="answer"><p>Open the piece in the Gallery. Tap the pencil to rename it. Choose Edit Finish, make your changes and tap Done to update the original. Tap Revert to discard the changes.</p>
+</div></details>
+<details id="en-missing"><summary>Why can’t I find my artwork?</summary>
+<div class="answer"><p>Choose All in the Gallery. If loading failed, tap Try Again. Your artwork is stored on your device. Deleting the app can erase it, so avoid reinstalling as a troubleshooting step. Restoring purchases does not recover artwork.</p>
+</div></details>
+</section>
+<section id="en-share"><h2>Wallpaper and sharing</h2>
+<details id="en-wallpaper"><summary>How do I use a crest as my wallpaper?</summary>
+<div class="answer"><p>Tap Wallpaper. Drag the crest to move it and pinch to resize it. Tap Save to Photos. In iPhone Settings, open Wallpaper, tap Add New Wallpaper and select the saved image.</p>
+</div></details>
+<details id="en-export"><summary>What if I can’t share an image or video?</summary>
+<div class="answer"><p>Open a piece in the Gallery and tap the share icon. Choose an image or video and an aspect ratio. Tap Share Image or Share Video and wait for the export to finish.</p>
+<p>If it fails, check your device’s available storage. If only saving to Photos fails, allow Wagara Motion to add photos in iPhone Settings.</p>
+</div></details>
+</section>
+<section id="en-purchases"><h2>Purchases and subscriptions</h2>
+<details id="en-plans"><summary>What’s included in each plan?</summary>
+<div class="answer"><p>Workshop Collection, Vol. 1 is a one-time purchase. It lets you save and share work made with all eight themes. Saving and sharing a basic finish is free.</p>
+<p>Premium Studio renews monthly or yearly. While subscribed, you get all eight themes plus Compare Finishes, Finish Presets, Transparent PNG, High Resolution and Batch Export. Ads are hidden while you own the collection or have an active subscription.</p>
+</div></details>
+<details id="en-restore"><summary>How do I restore a purchase?</summary>
+<div class="answer"><p>Sign in with the Apple Account you used for the purchase and connect to the internet. In the app’s Settings, tap the red seal at the top left to open Premium Studio. Choose Restore Purchases. You can also use Restore Purchase on the collection page. You do not need to buy it again.</p>
+<a href="https://support.apple.com/en-us/108096">Apple’s guide to restoring purchases</a>
+</div></details>
+<details id="en-cancel"><summary>How do I cancel or request a refund?</summary>
+<div class="answer"><p>Use Manage Subscriptions in Premium Studio or open iPhone Settings, tap your name and choose Subscriptions. Deleting the app does not cancel your plan.</p>
+<p>You normally keep access until the end of the paid period. Expiration does not erase your artwork or remove access to a separately purchased collection. Apple handles refund requests.</p>
+<a href="https://support.apple.com/en-us/118428">How to cancel with Apple</a>
+<a href="https://support.apple.com/en-us/118223">How to request a refund from Apple</a>
+</div></details>
+</section>
+<section id="en-data"><h2>Ads and data</h2>
+<details id="en-choices"><summary>How can I change or withdraw ad consent?</summary>
+<div class="answer"><p>Open Settings in the app and select Ad Privacy Options. If it is missing or you already purchased access, check Privacy Policy for available choices. Options depend on your region and device. The app may contact Google to check them.</p>
+<a href="../privacy/index.html#en-choices">Ad choices by region</a>
+</div></details>
+<details id="en-delete"><summary>How do I delete artwork or support records?</summary>
+<div class="answer"><p>Open a piece in the Gallery and tap the … menu at the top right. Choose Delete Artwork, then Delete. Remove any copies saved to Photos or other apps separately.</p>
+<p>To request deletion of support records, choose “Ads, privacy and data deletion” on the support form.</p>
+<a href="../privacy/index.html#en-delete">Deletion and backups</a>
+</div></details>
+</section>
+<section class="contact" id="en-contact">
+<h2>Contact us</h2>
+<a href="https://docs.google.com/forms/d/e/1FAIpQLSdI0F4nZsT0x9KcZYIPLstxJ3W3BU9F8L1Z80DvwcQxGUdGaQ/viewform?hl=en">Open the support form</a>
+<p>For a problem, tell us which screen you were on, what you did and what happened. Leave out passwords, order numbers and payment details.</p>
+<p>We use Google Forms for support. The form requires a category and a message. Your iPhone model, iOS version and email address are optional. Include your email address if you would like a reply.</p>
+<p>We use these details only to review, investigate and respond to your request and to keep necessary records.</p>
+<p>We delete our copies of form responses and email replies within 90 days of resolving your request.</p>
+<a href="../privacy/index.html#en-inquiries">How we handle support data</a>
+</section>
+<footer><div class="footlinks">
+<a href="../privacy/index.html#en">Privacy Policy</a>
+<a href="#en">↑ Back to top</a>
+</div><p>Wagara Motion · Daisuke Inoue</p>
+<p>When you visit this page on GitHub Pages, GitHub logs your IP address for security. <a href="https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages#data-collection">GitHub Pages</a></p>
+</footer></article>
+</main>
+<script>
+function selectLanguage() {
+  const hash = location.hash.slice(1);
+  const target = document.getElementById(hash);
+  const lang = target?.closest("article")?.lang || (navigator.language.startsWith("ja") ? "ja" : "en");
+  document.documentElement.lang = lang;
+  document.title = document.getElementById(lang + "-title").textContent + " · Wagara Motion";
+  for (const page of document.querySelectorAll("article")) page.hidden = page.lang !== lang;
+  for (const link of document.querySelectorAll(".langs a")) {
+    if (link.lang === lang) link.setAttribute("aria-current", "true");
+    else link.removeAttribute("aria-current");
+    const dest = link.lang + (target ? hash.slice(2) : "");
+    link.hash = document.getElementById(dest) ? dest : link.lang;
+  }
+  if (target?.tagName === "DETAILS") target.open = true;
+  if (target?.tagName === "ARTICLE") window.scrollTo(0,0);
+  else if (target) target.scrollIntoView();
+}
+for (const item of document.querySelectorAll("details")) {
+  item.addEventListener("toggle", () => {
+    const other = document.getElementById((item.id.startsWith("ja-") ? "en" : "ja") + item.id.slice(2));
+    if (other && other.open !== item.open) other.open = item.open;
+  });
+}
+addEventListener("hashchange", selectLanguage);
+selectLanguage();
+</script>
+</body>
+</html>
